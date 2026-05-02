@@ -1,3 +1,4 @@
 Name: NUR ATHIRAH BINTI ABDULLAH
 Matric Number:251594250
 Course: Data Science (AI)
+Hobby: Gaming
